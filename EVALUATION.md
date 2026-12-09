@@ -21,7 +21,110 @@ Total corpus resources: 33
 2. Test Cases
 
 Test 1 – Basic Question
+how do add a pet my family
+✦
+Pets are first-class members of your family in Famroot. In Edit Family, use the Add Pet node on a person to add their pet, and it appears on the tree with a Family Pet role. Pets are added and shown just like people, so the whole household is on the tree.
 
+Learn more · 3 sources
+Help
+Add a pet to the family
+This resource contains information relevant to your question.
+Help
+Add people to your family tree
+This resource contains information relevant to your question.
+Help
+Add parents, siblings, and other relatives
+This resource contains information relevant to your question.
+how do add my sister in family
+✦
+The tree's placeholder nodes cover spouse, son, daughter, and pet directly. To add other relatives such as parents or siblings, use Quick add by name from the person's menu and set how they're related, or add the connecting person first and build outward. Relationship types the tree understands include Father, Mother, Sibling, Spouse, Child, and their adopted variants. If a relative already exists elsewhere on the tree, connect them rather than creating a duplicate. If you connect someone the wrong way, use Modify Relationship to correct it.
+
+Learn more · 4 sources
+Help
+Add parents, siblings, and other relatives
+This resource contains information relevant to your question.
+Help
+Record adopted parents, siblings, and children
+This resource contains information relevant to your question.
+Help
+Add a second (or later) spouse
+This resource contains information relevant to your question.
+Video
+Video: recording a second marriage
+This resource contains information relevant to your question.
+How do I add a pet?
+✦
+Pets are first-class members of your family in Famroot. In Edit Family, use the Add Pet node on a person to add their pet, and it appears on the tree with a Family Pet role. Pets are added and shown just like people, so the whole household is on the tree.
+
+Learn more · 3 sources
+Help
+Add a pet to the family
+This resource contains information relevant to your question.
+Help
+Add people to your family tree
+This resource contains information relevant to your question.
+Help
+Add parents, siblings, and other relatives
+This resource contains information relevant to your question.
+How do I add my sister?
+✦
+The tree's placeholder nodes cover spouse, son, daughter, and pet directly. To add other relatives such as parents or siblings, use Quick add by name from the person's menu and set how they're related, or add the connecting person first and build outward. Relationship types the tree understands include Father, Mother, Sibling, Spouse, Child, and their adopted variants. If a relative already exists elsewhere on the tree, connect them rather than creating a duplicate. If you connect someone the wrong way, use Modify Relationship to correct it.
+
+Learn more · 4 sources
+Help
+Add parents, siblings, and other relatives
+This resource contains information relevant to your question.
+Help
+Record adopted parents, siblings, and children
+This resource contains information relevant to your question.
+Help
+Add a second (or later) spouse
+This resource contains information relevant to your question.
+Video
+Video: recording a second marriage
+This resource contains information relevant to your question.
+How do I add my father's second wife?
+✦
+A person can have more than one spouse, so re-marriages are recorded properly and no earlier spouse is removed. In Edit Family, use the Add Spouse node on the person again to add another partner. Famroot draws multiple-spouse connections so both partners show, and children can be connected under the spouse they belong to so half-siblings group correctly. Adding a second spouse never deletes the first.
+
+Learn more · 4 sources
+Discussion
+
+How do I add my dad's second wife without losing my mum?
+This resource contains information relevant to your question.
+
+Help
+
+Add a second (or later) spouse
+This resource contains information relevant to your question.
+
+Video
+
+Video: recording a second marriage
+This resource contains information relevant to your question.
+
+Help
+
+Add parents, siblings, and other relatives
+This resource contains information relevant to your question.
+
+How do I add adopted siblings? 
+
+Famroot distinguishes biological and adopted relationships. When you add or connect a parent, sibling, or child you can mark the link as adopted, and the person then shows with an Adopted label (Adopted Parent, Adopted Sibling, or Adopted). A show-adopted toggle lets you include or hide adopted connections on the tree. Recording this correctly keeps the Path Relation Viewer describing people the way your family actually would.
+
+Learn more · 4 sources
+Help
+Record adopted parents, siblings, and children
+This resource contains information relevant to your question.
+Help
+Add parents, siblings, and other relatives
+This resource contains information relevant to your question.
+Blog
+How to build your family tree, together with your family
+This resource contains information relevant to your question.
+Help
+Add a second (or later) spouse
+This resource contains information relevant to your question.
 Question:
 
 How do I add a person to my family tree?
