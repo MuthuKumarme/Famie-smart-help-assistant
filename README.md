@@ -1,18 +1,10 @@
-<<<<<<< HEAD
 Famie Smart Help Assistant
-=======
-#Famie Smart Help Assistant
->>>>>>> d3ced73eac4cabb72c356d2da6307eade3e2aae1
 
 A context-aware Smart Help Assistant designed to help users find relevant information and guidance from Famroot's help documentation.
 
 The application uses a React frontend and a Java Spring Boot backend. It retrieves relevant information from a structured knowledge corpus and provides answers with supporting references.
 
-<<<<<<< HEAD
 Features
-=======
-#Features
->>>>>>> d3ced73eac4cabb72c356d2da6307eade3e2aae1
 
 - Natural-language question input.
 - Corpus-based information retrieval.
@@ -22,11 +14,7 @@ Features
 - No-answer handling for unsupported questions.
 - Simple and responsive user interface.
 
-<<<<<<< HEAD
 Technology Stack
-=======
-#Technology Stack
->>>>>>> d3ced73eac4cabb72c356d2da6307eade3e2aae1
 
 Component| Technology
 Frontend| React 18
@@ -39,11 +27,7 @@ Build Tool| Maven
 JSON Processing| Jackson
 Knowledge Base| JSON
 
-<<<<<<< HEAD
 Project Structure
-=======
-#Project Structure
->>>>>>> d3ced73eac4cabb72c356d2da6307eade3e2aae1
 
 Famie-smart-help-assistant/
 │
@@ -84,11 +68,7 @@ Famie-smart-help-assistant/
 ├── EVALUATION.md
 └── .gitignore
 
-<<<<<<< HEAD
 Prerequisites
-=======
-#Prerequisites
->>>>>>> d3ced73eac4cabb72c356d2da6307eade3e2aae1
 
 Install the following before running the application:
 
@@ -97,22 +77,14 @@ Install the following before running the application:
 - Node.js and npm
 - Git
 
-<<<<<<< HEAD
 Verify the installations:
-=======
-#Verify the installations:
->>>>>>> d3ced73eac4cabb72c356d2da6307eade3e2aae1
 
 java -version
 mvn -version
 node -version
 npm -version
 
-<<<<<<< HEAD
 Getting Started
-=======
-#Getting Started
->>>>>>> d3ced73eac4cabb72c356d2da6307eade3e2aae1
 
 1. Clone the Repository
 
